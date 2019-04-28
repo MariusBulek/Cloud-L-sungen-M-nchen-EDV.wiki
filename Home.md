@@ -10,6 +10,8 @@ Hier ein paar Hinweise zu unserem Unternehmen:
 ![IT Dienstleister München, EDV, Computer, Cloud, Big Data, IoT (Internet of Things), Datev](https://modern-it-solutions.de/____impro/1/Steuerberaterin%20Bulek%20Muenchen%20Pasing%20Laim%20Nymphenburg%20Gern%20Hadern%20Digitale%20Buchhaltung%20Lohn%20Fibu%20Erbschaft%2016.jpg?etag=%2256b33-5c95072f%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=436%2B436&quality=85)
 
 ![EDV Dienstleistung München, Consulting, IT Beratung](https://modern-it-solutions.de/____impro/1/onewebmedia/bildmarke_farbe.png?etag=%2235f0-5502a159%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=210%2B206&extract=0%2B0%2B201%2B206)
+
+
 Unser qualifiziertes Team von der Bulek IT aus München kümmert sich um alle Fragen rund um Ihre Informations- und Kommunikationstechnik. Nicht nur für große Konzerne, sondern auch für mittelständische und kleine Unternehmen sind [IT-Consulting und EDV-Beratung München](https://modern-it-solutions.de/services/edv-beratung.html) heute unverzichtbar. Wir sorgen für die Einrichtung der passenden Infrastruktur, beschaffen Ihnen hochwertige Hardware und erledigen die zuverlässige Sicherung und Archivierung Ihrer Daten. Gerne erläutern wir Ihnen die Chancen, die sich aus dem Einsatz der Cloud als auch Internet of Things (IoT) für Sie ergeben. Wir haben die passende [Outsourcing](https://modern-it-solutions.de/services/outsourcing.html) Lösung für Sie.
 
 ## BIG-DATA 
